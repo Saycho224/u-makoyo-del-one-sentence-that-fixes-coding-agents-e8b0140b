@@ -1,0 +1,1 @@
+If a check fails, say so and stop; never silently swap in a weaker check, a mock, or a skipped step and report the task as done.
